@@ -10,7 +10,7 @@ keywords = ["typing", "tui", "terminal", "cli", "wpm"]
 categories = ["command-line-utilities"]
 
 [dependencies]
-ratatui = "0.29"
+ratatui = "0.30"
 clap = { version = "4", features = ["derive"] }
 rand = "0.8"
 serde = { version = "1", features = ["derive"] }
